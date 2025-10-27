@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TallerS4DanielOrozco</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="form-contanier">
+        <H1>TallerS4</H1>
+        <h2>Realizado por: <strong>Daniel Orozco</strong></h2>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <label>Nombre completo: </label>
+            <br>
+            <input class="in-nombre" type="text" name="nombre" placeholder="Ingresa tu nombre" required>
+            <br>
+            <label>Genero:</label>
+            <div class="radio-group">
+                <label><input class="rd" type="radio" name="genero" value="M"> Masculino</label>
+                <label><input class="rd" type="radio" name="genero" value="F"> Femenino</label>
+            </div>
+
+            <label>Intereses:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="intereses" value="tecnologia"> Tecnología</label>
+                <label><input type="checkbox" name="intereses" value="deporte"> Deporte</label>
+                <label><input type="checkbox" name="intereses" value="arte"> Arte</label>
+            </div>
+            <label>Subir Archivo:</label>
+            <br>
+            <input class="foto" type="file" name="foto">
+            <input type="hidden" name="id" value="001">
+            
+            <div class="buttons">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

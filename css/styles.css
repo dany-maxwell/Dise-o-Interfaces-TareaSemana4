@@ -1,0 +1,71 @@
+body{
+    background-color: #B0CDD4;
+    font-family:'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+.form-contanier{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    width: 400px;
+    border-radius: 15px;
+}
+.form-contanier form{
+    font-size: 20px;
+    text-align: left;
+    padding: 20px;
+}
+
+.in-nombre{
+    background-color: aliceblue;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    margin: 5px 0;      
+}
+.radio-group{
+    font-size: 15px;
+    color: gray;
+    text-align: center;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 5px;
+    width: 100%;
+    margin: 5px 0; 
+}
+
+.checkbox-group{
+    font-size: 15px;
+    color: gray;
+    text-align: center;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 5px;
+    width: 100%;
+    margin: 5px 0; 
+}
+
+.foto{
+    color: gray;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    margin: 5px 0;  
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 5px 0;  
+    gap: 30px;
+}
+
+.buttons input{
+    background-color: #5996A6;
+    color: aliceblue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+}
